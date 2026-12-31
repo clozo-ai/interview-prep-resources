@@ -49,6 +49,7 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Resume bullets that survive the interview](resume-bullets-that-survive-the-interview.md) - the action + mechanism + number shape, with rewrites.
 - ["What is your greatest weakness?" - an answer that names a real one](greatest-weakness-interview-answer.md) - weakness, cost, system, evidence - and which weaknesses are safe for which role.
 - [Design a news feed (Twitter / Instagram style): a system design interview breakdown](system-design-news-feed.md) - fan-out on write vs read, the celebrity hybrid, and the worker that makes it hold.
+- [The take-home assignment: a checklist that gets you to the interview](take-home-assignment-checklist.md) - scope, README, clean-clone check and a 20-minute self-review.
 
 ## Topics worth covering
 
