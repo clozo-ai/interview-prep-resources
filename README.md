@@ -33,6 +33,12 @@ Most candidates read an answer and move on. The ones who get offers can answer a
 
 If you cannot get past step 4 on your own, look at the answer, then close it and explain it out loud from memory.
 
+## Worked guides in this repo
+
+- [Processes vs threads: the interview answer that actually earns points](processes-vs-threads-interview-answer.md) - isolation vs sharing, with runnable Python examples.
+- [Design a rate limiter: a 10-part system design interview breakdown](system-design-rate-limiter.md) - requirements through trade-offs in the order an interviewer asks them.
+- [How to explain a project in an interview without drowning in detail](explain-a-project-in-an-interview.md) - the five-sentence spine for "tell me about a project".
+
 ## Topics worth covering
 
 - **Data structures and algorithms**: arrays, strings, hashing, trees, graphs, heaps, tries, dynamic programming, binary search, sliding window.
