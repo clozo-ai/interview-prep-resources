@@ -54,6 +54,11 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - ["Tell me about a time you disagreed with your manager": the answer that shows judgement](disagreed-with-your-manager-interview-answer.md) - disagree with the numbers, bring a smaller proposal, commit either way.
 - ["Tell me about a time you failed" - an answer that names a real cost](tell-me-about-a-time-you-failed-interview-answer.md) - the four sentences, a worked example, and the failure stories to avoid.
 - [Design a notification service (push, email, SMS): a system design interview breakdown](system-design-notification-service.md) - priority queues, idempotency, quiet hours and provider failover.
+- [Design a payment system: a system design interview breakdown](system-design-payment-system.md) - idempotency keys, an append-only ledger, and the reconciliation job that makes exactly-once survivable.
+- ["What is your greatest achievement?": how to answer it in an interview](how-to-answer-what-is-your-greatest-achievement.md) - the four-part structure, a worked example, and how to choose the story.
+- [SQL interview questions and answers for software engineers](sql-interview-questions-and-answers.md) - joins that trip people up, why a query is slow, and what a transaction really guarantees.
+- [REST API design interview questions and answers](rest-api-design-interview-questions.md) - endpoints, idempotency, error contracts and the versioning answer.
+- [How to prepare for a technical interview in one week](how-to-prepare-for-a-technical-interview-in-one-week.md) - a day-by-day plan that ends with a timed mock, not a bigger problem list.
 
 ## Topics worth covering
 
