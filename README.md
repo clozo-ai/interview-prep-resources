@@ -91,3 +91,6 @@ Interview Clozo is a real-time AI interview copilot for Mac and Windows. It list
 ## Contributing
 
 Found a question that is missing, an explanation that is unclear, or a broken link? Open an issue with the question, the company it was reported at (if known), and what you would add. Corrections and additions are welcome.
+
+- ["Tell me about a time you failed" - an answer that names a real cost](tell-me-about-a-time-you-failed-interview-answer.md) - the four sentences, a worked example, and the failure stories to avoid.
+- [Design a notification service (push, email, SMS): a system design interview breakdown](system-design-notification-service.md) - priority queues, idempotency, quiet hours and provider failover.
