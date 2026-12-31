@@ -52,6 +52,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [The take-home assignment: a checklist that gets you to the interview](take-home-assignment-checklist.md) - scope, README, clean-clone check and a 20-minute self-review.
 - [Negotiating an offer: the conversation after "we'd like to hire you"](negotiating-a-job-offer.md) - the four sentences, what actually moves, and the order of the call.
 - ["Tell me about a time you disagreed with your manager": the answer that shows judgement](disagreed-with-your-manager-interview-answer.md) - disagree with the numbers, bring a smaller proposal, commit either way.
+- ["Tell me about a time you failed" - an answer that names a real cost](tell-me-about-a-time-you-failed-interview-answer.md) - the four sentences, a worked example, and the failure stories to avoid.
+- [Design a notification service (push, email, SMS): a system design interview breakdown](system-design-notification-service.md) - priority queues, idempotency, quiet hours and provider failover.
 
 ## Topics worth covering
 
@@ -92,5 +94,3 @@ Interview Clozo is a real-time AI interview copilot for Mac and Windows. It list
 
 Found a question that is missing, an explanation that is unclear, or a broken link? Open an issue with the question, the company it was reported at (if known), and what you would add. Corrections and additions are welcome.
 
-- ["Tell me about a time you failed" - an answer that names a real cost](tell-me-about-a-time-you-failed-interview-answer.md) - the four sentences, a worked example, and the failure stories to avoid.
-- [Design a notification service (push, email, SMS): a system design interview breakdown](system-design-notification-service.md) - priority queues, idempotency, quiet hours and provider failover.
