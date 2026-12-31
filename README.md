@@ -47,6 +47,7 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [STAR stories that survive follow-ups](behavioural-interview-star-stories-follow-ups.md) - five stories instead of fifty, and the drills for the follow-up questions.
 - [Design a chat app (WhatsApp-style): a system design interview breakdown](system-design-chat-app.md) - WebSocket gateways, per-chat sequence numbers, outbox delivery and failure modes.
 - [Resume bullets that survive the interview](resume-bullets-that-survive-the-interview.md) - the action + mechanism + number shape, with rewrites.
+- ["What is your greatest weakness?" - an answer that names a real one](greatest-weakness-interview-answer.md) - weakness, cost, system, evidence - and which weaknesses are safe for which role.
 
 ## Topics worth covering
 
