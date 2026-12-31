@@ -43,6 +43,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - ["Tell me about yourself": a 60-second structure that survives follow-ups](tell-me-about-yourself-in-60-seconds.md) - four sentences, one number, and the doors you actually want opened.
 - [Questions to ask the interviewer: 12 that make you sound senior](questions-to-ask-the-interviewer.md) - what to ask the hiring manager, a peer engineer, and a recruiter - and three to skip.
 - ["Why should we hire you?": a three-part answer that does not sound like a sales pitch](why-should-we-hire-you-interview-answer.md) - the match, the proof, the plan.
+- [Design a URL shortener: a 10-part system design interview breakdown](system-design-url-shortener.md) - requirements, key generation, caching, expiry and the follow-ups.
+- [STAR stories that survive follow-ups](behavioural-interview-star-stories-follow-ups.md) - five stories instead of fifty, and the drills for the follow-up questions.
 
 ## Topics worth covering
 
