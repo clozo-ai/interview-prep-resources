@@ -38,9 +38,11 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Processes vs threads: the interview answer that actually earns points](processes-vs-threads-interview-answer.md) - isolation vs sharing, with runnable Python examples.
 - [Design a rate limiter: a 10-part system design interview breakdown](system-design-rate-limiter.md) - requirements through trade-offs in the order an interviewer asks them.
 - [How to explain a project in an interview without drowning in detail](explain-a-project-in-an-interview.md) - the five-sentence spine for "tell me about a project".
-- [Talk it through, then the code: how to handle a coding round out loud](coding-interview-talk-it-through-this-out-loud.md)
-- [What to say when you get stuck in a coding interview](what-to-say-when-you-get-stuck-in-a-coding-interview.md)
-- ["Tell me about yourself": a 60-second structure that survives follow-ups](tell-me-about-yourself-in-60-seconds.md) - four sentences, one number, and the doors you actually want opened. - a six-step script for the silence, and a one-line ask for a hint. - a sliding-window walkthrough from restating the problem to complexity, said out loud.
+- [Talk it through, then the code: how to handle a coding round out loud](coding-interview-talk-it-through-this-out-loud.md) - a sliding-window walkthrough from restating the problem to complexity, said out loud.
+- [What to say when you get stuck in a coding interview](what-to-say-when-you-get-stuck-in-a-coding-interview.md) - a six-step script for the silence, and a one-line ask for a hint.
+- ["Tell me about yourself": a 60-second structure that survives follow-ups](tell-me-about-yourself-in-60-seconds.md) - four sentences, one number, and the doors you actually want opened.
+- [Questions to ask the interviewer: 12 that make you sound senior](questions-to-ask-the-interviewer.md) - what to ask the hiring manager, a peer engineer, and a recruiter - and three to skip.
+- ["Why should we hire you?": a three-part answer that does not sound like a sales pitch](why-should-we-hire-you-interview-answer.md) - the match, the proof, the plan.
 
 ## Topics worth covering
 
