@@ -45,6 +45,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - ["Why should we hire you?": a three-part answer that does not sound like a sales pitch](why-should-we-hire-you-interview-answer.md) - the match, the proof, the plan.
 - [Design a URL shortener: a 10-part system design interview breakdown](system-design-url-shortener.md) - requirements, key generation, caching, expiry and the follow-ups.
 - [STAR stories that survive follow-ups](behavioural-interview-star-stories-follow-ups.md) - five stories instead of fifty, and the drills for the follow-up questions.
+- [Design a chat app (WhatsApp-style): a system design interview breakdown](system-design-chat-app.md) - WebSocket gateways, per-chat sequence numbers, outbox delivery and failure modes.
+- [Resume bullets that survive the interview](resume-bullets-that-survive-the-interview.md) - the action + mechanism + number shape, with rewrites.
 
 ## Topics worth covering
 
