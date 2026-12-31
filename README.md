@@ -1,2 +1,69 @@
-# interview-prep-resources
-Open interview prep hub: 2,500+ interview questions with worked answers for top tech companies, plus answer frameworks for coding, system design and behavioural rounds.
+# Interview Prep Resources
+
+A free, open hub for technical interview preparation: a worked-question library, an answer framework you can reuse for any question, and a study checklist for coding, system design and behavioural rounds.
+
+Maintained by [Interview Clozo](https://interview.clozo.ai/?utm_source=github&utm_medium=organic&utm_campaign=50ch&utm_content=IC-2026-12-31-02), a real-time AI interview copilot for Mac and Windows.
+
+## Start here: 2,500+ interview questions with worked answers
+
+The **Leaked Interview Questions** library is free and needs no signup:
+
+https://interview.clozo.ai/q/?utm_source=github&utm_medium=organic&utm_campaign=50ch&utm_content=IC-2026-12-31-02
+
+It covers questions from companies like Google, Microsoft, Apple, Meta, OpenAI and Anthropic, each with a worked answer written to pass the hiring bar. Use it as a reference while you study the frameworks below.
+
+## How to study any question properly
+
+Most candidates read an answer and move on. The ones who get offers can answer all ten of these for each question:
+
+1. **The question** - state it in your own words, including the constraints you would confirm first.
+2. **Why interviewers ask it** - which skill or competency is being tested.
+3. **What a weak answer looks like** - the common mistakes.
+4. **How to approach it** - the reasoning, step by step.
+5. **The optimal solution** - well explained, not memorised.
+6. **Alternative approaches** - when a different trade-off is reasonable.
+7. **Time and space complexity** - Big-O for the main solution and the alternatives.
+8. **Follow-up questions** - how the interviewer is likely to extend it.
+9. **What the interviewer is evaluating** - the knowledge plus the communication.
+10. **Further practice** - two or three related problems to try next.
+
+If you cannot get past step 4 on your own, look at the answer, then close it and explain it out loud from memory.
+
+## Topics worth covering
+
+- **Data structures and algorithms**: arrays, strings, hashing, trees, graphs, heaps, tries, dynamic programming, binary search, sliding window.
+- **System design**: requirements and trade-offs, API design, storage choices, caching, queues and streams, consistency, sharding and replication, rate limiting, observability.
+- **Role-specific coding**: frontend (React, browser rendering, accessibility), backend (APIs, concurrency), data engineering (SQL, pipelines), ML/AI (training, evaluation, LLM apps).
+- **Behavioural**: STAR stories for conflict, failure, ambiguity, ownership and impact; keep 5-6 strong stories and adapt them.
+- **Role fit and resume**: be ready to defend every line of your resume, including metrics.
+- **Questions for the interviewer**: team goals in the first 90 days, what success looks like, how decisions get made.
+
+## A simple four-week plan
+
+- **Week 1** - fundamentals: pick one coding pattern per day, solve 5-8 problems per pattern, and write down mistakes in a log.
+- **Week 2** - system design: one prompt per day, whiteboard the trade-offs and practise a 5-minute overview answer.
+- **Week 3** - company and role preparation: work through the worked-question library for the companies you are interviewing with and practise the follow-ups.
+- **Week 4** - rehearsal: mock interviews (live or with a recorded partner), then review the answers you gave and fix the two weakest ones.
+
+## Common mistakes
+
+- Memorising solutions instead of patterns.
+- Jumping to code before restating the problem and naming constraints.
+- Giving only a high-level system design answer without numbers, trade-offs or failure handling.
+- Behavioural answers with no clear result, or inaccurate metrics.
+- Not practising out loud under time pressure.
+- Skipping the questions you get to ask the interviewer.
+
+## About Interview Clozo
+
+Interview Clozo is a real-time AI interview copilot for Mac and Windows. It listens to your live interview, recognises the question and shows a personalised, resume-grounded answer in a private cockpit that stays out of supported screen shares and recordings. It also includes AI mock interviews with scored debriefs and daily drills.
+
+- Website: https://interview.clozo.ai/
+- Free question library: https://interview.clozo.ai/q/
+- Available for Mac and Windows.
+
+*Disclosure: this repository is maintained by Interview Clozo.*
+
+## Contributing
+
+Found a question that is missing, an explanation that is unclear, or a broken link? Open an issue with the question, the company it was reported at (if known), and what you would add. Corrections and additions are welcome.
