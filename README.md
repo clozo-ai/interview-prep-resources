@@ -4,6 +4,10 @@ A free, open hub for technical interview preparation: a worked-question library,
 
 Maintained by [Interview Clozo](https://interview.clozo.ai/?utm_source=github&utm_medium=organic&utm_campaign=50ch&utm_content=IC-2026-12-31-02), a real-time AI interview copilot for Mac and Windows.
 
+## Free books (PDF + EPUB, no paywall)
+
+Nine complete volumes of Leaked Interview Questions are free to download in this repository — see [BOOKS.md](BOOKS.md) for the full table with Archive.org, Scribd and SlideShare mirrors.
+
 ## Start here: 2,500+ interview questions with worked answers
 
 The **Leaked Interview Questions** library is free and needs no signup:
