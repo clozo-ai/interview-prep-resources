@@ -59,6 +59,7 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [SQL interview questions and answers for software engineers](sql-interview-questions-and-answers.md) - joins that trip people up, why a query is slow, and what a transaction really guarantees.
 - [REST API design interview questions and answers](rest-api-design-interview-questions.md) - endpoints, idempotency, error contracts and the versioning answer.
 - [How to prepare for a technical interview in one week](how-to-prepare-for-a-technical-interview-in-one-week.md) - a day-by-day plan that ends with a timed mock, not a bigger problem list.
+- [Design a ride-hailing app (Uber-style): a system design interview breakdown](system-design-ride-hailing.md) - a geospatial index for moving drivers, the conditional accept that stops double assignment, and the trip state machine.
 
 ## Topics worth covering
 
