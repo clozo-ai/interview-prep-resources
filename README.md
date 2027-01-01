@@ -60,6 +60,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [REST API design interview questions and answers](rest-api-design-interview-questions.md) - endpoints, idempotency, error contracts and the versioning answer.
 - [How to prepare for a technical interview in one week](how-to-prepare-for-a-technical-interview-in-one-week.md) - a day-by-day plan that ends with a timed mock, not a bigger problem list.
 - [Design a ride-hailing app (Uber-style): a system design interview breakdown](system-design-ride-hailing.md) - a geospatial index for moving drivers, the conditional accept that stops double assignment, and the trip state machine.
+- [Design a search autocomplete (typeahead): a system design interview breakdown](system-design-search-autocomplete.md) - trie sharding, top-N per prefix, and separating the fast read path from the hourly rebuild.
+- [Design a ticket-booking system (Ticketmaster-style): a system design interview breakdown](system-design-ticket-booking.md) - the conditional UPDATE that stops a double sale, expiry without a scheduler per seat, and the on-sale spike.
+- [Design a collaborative document editor (Google Docs-style): a system design interview breakdown](system-design-collaborative-editing.md) - OT vs CRDT, a per-document actor that orders operations, and offline reconciliation.
+- ["Why do you want to work here?": an answer that is not a compliment](why-do-you-want-to-work-here-interview-answer.md) - specific work, your proof, the honest question - and where to find the specific thing in 20 minutes.
+- ["Where do you see yourself in five years?": the answer that shows direction](where-do-you-see-yourself-in-five-years-interview-answer.md) - a capability, not a title, with examples and the follow-ups.
+- ["Tell me about a time you led a project": the answer that shows ownership](tell-me-about-a-time-you-led-a-project-interview-answer.md) - the four parts, a worked example, and how to pick the story.
 
 ## Topics worth covering
 
