@@ -186,6 +186,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design ticket transfers: the system design interview breakdown](system-design-ticket-transfer.md) - ownership as a versioned conditional update over a ledger, one open transfer per ticket, QR nonce changes on transfer, offline gate snapshots with first-scan-wins and duplicate flags.
 - ["How do you handle failure?": the interview answer that shows you own the recovery](how-to-answer-how-do-you-handle-failure.md) - four beats (happened / did / cause / changed), a concrete example, traps like the fake weakness and the blame answer, and the follow-up to rehearse.
 - ["Why do you want to work here?": the interview answer that proves you did the reading](how-to-answer-why-this-company.md) - three beats (noticed / done / want), where to find real specifics, flattery traps, and the follow-ups to prepare.
+- [Design car rental: the system design interview breakdown](system-design-car-rental.md) - day-bucket availability counters per city/class with a buffer, hold-then-pay with expiry sweeper, licence and deposit hold at pickup, late fees on return, maintenance as a decrement, prices stored per day.
+- ["Where do you see yourself in three years?": the interview answer that sounds planned, not scripted](how-to-answer-where-do-you-see-yourself-in-three-years.md) - three beats (be good at / already doing / why here), title-ladder and flight-risk traps, the follow-ups to rehearse.
 
 ## Topics worth covering
 
