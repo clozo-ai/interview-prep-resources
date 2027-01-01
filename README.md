@@ -129,6 +129,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a real-time stock ticker: the system design interview breakdown](system-design-stock-ticker.md) - conflate to the latest price per 100ms, subscribe-only fan-out, snapshot then deltas with sequence numbers.
 - ["What would you do in your first 30 days?": the answer that shows you plan before you act](how-to-answer-what-would-you-do-in-your-first-30-days.md) - listen and document, one small visible fix, then own a piece of the roadmap.
 - ["Tell me about a time you dealt with a difficult stakeholder": the answer that shows influence without authority](tell-me-about-a-time-you-dealt-with-a-difficult-stakeholder-interview-answer.md) - stakes, the question that found the real need, the alternative, the lesson.
+- [Design distributed tracing: the system design interview breakdown](system-design-distributed-tracing.md) - trace/span model, context in headers, tail sampling for errors and slow traces, collector out of the request path.
+- [Design an ad serving system: the system design interview breakdown](system-design-ad-serving.md) - candidate retrieval, batched feature fetch, bid x pCTR auction, edge-resident budget counters with pacing, dedup event pipeline.
+- [Design a photo sharing app: the system design interview breakdown](system-design-photo-sharing.md) - presigned uploads, async media workers, hash-versioned CDN variants, hybrid feed (push + pull for celebrities), cursor pagination.
+- [Design package tracking: the system design interview breakdown](system-design-package-tracking.md) - append-only scan log, dedupe on carrier event id, forward-only milestone state machine, cached timeline, milestone-only notifications.
+- ["Where do you see yourself in five years?": the answer that shows direction, not a script](how-to-answer-where-do-you-see-yourself-in-five-years.md) - name the direction, connect it to this role, commit honestly.
+- ["Tell me about a time you missed a deadline": the answer that earns trust instead of excuses](tell-me-about-a-time-you-missed-a-deadline-interview-answer.md) - when you knew, when you said, what options you brought, what changed.
 
 ## Topics worth covering
 
