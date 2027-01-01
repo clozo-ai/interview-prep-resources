@@ -102,6 +102,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [\"Tell me about a mentor who shaped you\": the answer that shows you can be coached](how-to-answer-tell-me-about-a-mentor.md) - one specific lesson, the habit it changed, and what you pass on.
 - [\"Why do you want to change jobs?\": the answer that sounds like a plan, not an escape](how-to-answer-why-do-you-want-to-change-jobs.md) - what is good, what is missing, why here.
 - [\"How do you prioritise your work?\": the answer that shows a system, not a gut](how-to-answer-how-do-you-prioritise-your-work.md) - criteria, a visible queue, and saying what falls off the list.
+- [Design a feature flag service: the system design interview breakdown](system-design-feature-flags.md) - deterministic bucketing, push snapshots to local caches, fail safe to the last known state.
+- [Design a price tracker: the system design interview breakdown](system-design-price-tracker.md) - adaptive crawl intervals, per-domain politeness, change-only price history, idempotent alerts.
+- [Design an email delivery system: the system design interview breakdown](system-design-email-delivery.md) - an idempotent queue in front of multiple providers, webhook-driven status, suppression lists.
+- [Design chat presence: the system design interview breakdown](system-design-chat-presence.md) - TTL heartbeats, state-change-only fan-out, ephemeral typing signals, soft-state last seen.
+- [\"Tell me about a time you took ownership\": the answer that shows judgment, not a badge](tell-me-about-a-time-you-took-ownership-interview-answer.md) - the gap, the decision, the unglamorous work, the result, the boundary.
+- [\"How do you handle ambiguity?\": the answer that shows you can ship without perfect information](how-do-you-handle-ambiguity-interview-answer.md) - the fog, the cheapest question, the reversible assumption.
 
 ## Topics worth covering
 
