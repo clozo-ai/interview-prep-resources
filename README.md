@@ -123,6 +123,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design an expense-splitting app: the system design interview breakdown](system-design-expense-splitting.md) - append-only ledger in minor units, deterministic remainder cents, greedy settle-up is a suggestion.
 - [\"What do you know about our company?\": how to answer it](how-to-answer-what-do-you-know-about-our-company.md) - one product fact, one recent thing, one connection, one question.
 - [\"Are you interviewing elsewhere?\": how to answer it](how-to-answer-are-you-interviewing-elsewhere.md) - yes, the stage not the names, a reason pointing at them, ask their timeline.
+- [Design surge pricing: the system design interview breakdown](system-design-surge-pricing.md) - per-cell 60s windows, dampened capped multiplier with hysteresis, pinned quotes, fast decay.
+- [Design live comments for a livestream: the system design interview breakdown](system-design-live-comments.md) - per-stream log for ordering, broadcaster with subscriber registry, bounded buffers, HTTP backfill.
+- [Design a digital wallet: the system design interview breakdown](system-design-digital-wallet.md) - append-only double-entry ledger, optimistic concurrency, idempotency keys, daily reconciliation.
+- [Design a real-time stock ticker: the system design interview breakdown](system-design-stock-ticker.md) - conflate to the latest price per 100ms, subscribe-only fan-out, snapshot then deltas with sequence numbers.
+- ["What would you do in your first 30 days?": the answer that shows you plan before you act](how-to-answer-what-would-you-do-in-your-first-30-days.md) - listen and document, one small visible fix, then own a piece of the roadmap.
+- ["Tell me about a time you dealt with a difficult stakeholder": the answer that shows influence without authority](tell-me-about-a-time-you-dealt-with-a-difficult-stakeholder-interview-answer.md) - stakes, the question that found the real need, the alternative, the lesson.
 
 ## Topics worth covering
 
