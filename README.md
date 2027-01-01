@@ -88,6 +88,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [\"Why should we not hire you?\": the answer that builds trust](how-to-answer-why-should-we-not-hire-you.md) - a real non-fatal gap, the mitigation, and why it isn't a dealbreaker.
 - [Design a real-time leaderboard: the system design interview breakdown](system-design-leaderboard.md) - sharded sorted sets, a merged top 100, and snapshot rank offsets.
 - [\"Tell me about a time you had to persuade someone\": the STAR answer that shows influence](tell-me-about-a-time-you-had-to-persuade-someone-interview-answer.md) - a real disagreement and the moment you changed tack.
+- [Design a file sync service (Dropbox-style): the system design interview breakdown](system-design-file-sync.md) - content-addressed blocks, a per-user journal, and conflict copies.
+- [\"Tell me about a time you had a conflict with a coworker\": the STAR answer without the drama](tell-me-about-a-time-you-had-a-conflict-with-a-coworker-interview-answer.md) - the disagreement, the 20-minute conversation, the benchmark.
 
 ## Topics worth covering
 
