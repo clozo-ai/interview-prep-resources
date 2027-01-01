@@ -79,6 +79,9 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - ["Why are you leaving your current job?": the answer that stays about the future](why-are-you-leaving-your-job-interview-answer.md) - three sentences, complaints translated, and the follow-ups.
 - ["What are your salary expectations?": how to answer without naming a number first](how-to-answer-salary-expectations.md) - total comp, close range, and the momentum question instead of a concession.
 - ["Tell me about a time you received difficult feedback": the answer that shows you can hear it](difficult-feedback-interview-answer.md) - the feedback in their words, the loop closed with evidence, and the follow-ups.
+- [Design a web crawler (Google-style): the system design interview breakdown](system-design-web-crawler.md) - a host-partitioned frontier, politeness by lease, and re-crawl by observed change rate.
+- ["Tell me about a time you missed a deadline": the answer that shows you saw it coming](tell-me-about-a-time-you-missed-a-deadline-interview-answer.md) - the early signal, the recovery, and the one change you kept.
+- [Design a distributed job scheduler (cron at scale): the system design interview breakdown](system-design-job-scheduler.md) - a due index with SKIP LOCKED, leases with heartbeats, and idempotent handlers.
 
 ## Topics worth covering
 
