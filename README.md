@@ -194,6 +194,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design abandoned cart recovery: the system design interview breakdown](system-design-abandoned-cart.md) - cart identity and login merge, debounce on a delayed queue instead of a table scan, an explicit eligibility rule set with a send-time frequency cap, signed recovery token, holdout group for real lift.
 - ["Tell me about a time you had to fire someone": the interview answer that shows judgment, not cruelty](tell-me-about-a-time-you-had-to-fire-someone-interview-answer.md) - four beats (situation / what you tried first / the decision and how you delivered it / what you changed afterwards), traps, and the follow-ups to rehearse.
 - ["How do you handle ambiguity?": the interview answer that shows you make decisions, not noise](how-to-answer-how-do-you-handle-ambiguity.md) - find the blocking decision, state assumptions and act on reversible calls, write the answer down, and bring a real example.
+- [Design seller payouts: the system design interview breakdown](system-design-seller-payouts.md) - double-entry append-only ledger, pending vs available vs reserve so refunds never claw back, payout reserved under a lock with the payout id as idempotency key, reconciliation instead of blind retries.
+- [Design a referral program: the system design interview breakdown](system-design-referral-program.md) - attribution written once at signup and immutable, qualification on an event that costs the attacker money, conditional state machine with idempotent reward issuance, fraud signals and clawback.
 
 ## Topics worth covering
 
