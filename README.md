@@ -135,6 +135,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design package tracking: the system design interview breakdown](system-design-package-tracking.md) - append-only scan log, dedupe on carrier event id, forward-only milestone state machine, cached timeline, milestone-only notifications.
 - ["Where do you see yourself in five years?": the answer that shows direction, not a script](how-to-answer-where-do-you-see-yourself-in-five-years.md) - name the direction, connect it to this role, commit honestly.
 - ["Tell me about a time you missed a deadline": the answer that earns trust instead of excuses](tell-me-about-a-time-you-missed-a-deadline-interview-answer.md) - when you knew, when you said, what options you brought, what changed.
+- [Design a log aggregation system: the system design interview breakdown](system-design-log-aggregation.md) - agent buffers, Kafka partitioned by service, hot index + Parquet lake, dynamic sampling, live tail ring buffer.
+- [Design product search for an e-commerce site: the system design interview breakdown](system-design-product-search.md) - CDC to enriched index, query understanding, 1000 to 50 LTR re-rank, facets from the index, zero-result loop.
+- [Design a video transcoding pipeline: the system design interview breakdown](system-design-video-transcoding.md) - presigned upload, per-segment fan-out to ffmpeg workers, idempotent task keys, HLS/DASH packaging, early playback.
+- [Design a PDF invoice generation service: the system design interview breakdown](system-design-invoice-pdf.md) - gapless number per entity/year in the same txn, pinned template version + snapshot, immutable object store, send-once email.
+- ["What is your management style?": the answer that separates a lead from a boss](how-to-answer-what-is-your-management-style.md) - context over control, two mechanisms, one example, one adaptation.
+- ["Tell me about a time you had competing priorities": the answer that shows you can triage](tell-me-about-a-time-you-had-competing-priorities-interview-answer.md) - impact x deadline x reversibility, tell every owner before it slips.
 
 ## Topics worth covering
 
