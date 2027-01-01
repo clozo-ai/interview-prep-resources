@@ -52,6 +52,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [The take-home assignment: a checklist that gets you to the interview](take-home-assignment-checklist.md) - scope, README, clean-clone check and a 20-minute self-review.
 - [Negotiating an offer: the conversation after "we'd like to hire you"](negotiating-a-job-offer.md) - the four sentences, what actually moves, and the order of the call.
 - ["Tell me about a time you disagreed with your manager": the answer that shows judgement](disagreed-with-your-manager-interview-answer.md) - disagree with the numbers, bring a smaller proposal, commit either way.
+- [Design a distributed cache: the system design interview breakdown](system-design-distributed-cache.md) - consistent hashing, stampede protection, invalidation and failure modes.
+- [Design a search engine: the system design interview breakdown](system-design-search-engine.md) - crawl, inverted index sharded by document, BM25 then a re-ranker.
+- ["Walk me through your resume": the answer that controls the next 20 minutes](how-to-answer-walk-me-through-your-resume.md) - now, back, then - two minutes, two projects named.
+- ["Tell me about a time you had to say no": the answer that shows judgement](tell-me-about-a-time-you-had-to-say-no-interview-answer.md) - the trade-off, the smaller yes, the date.
+- ["Are you willing to relocate?" and other logistics questions people answer badly](are-you-willing-to-relocate-interview-answer.md) - exact sentences for the first-call questions.
+- ["SQL or NoSQL - which would you pick?" the answer interviewers want to hear](sql-vs-nosql-interview-answer.md) - access patterns first, then the store, then the trade-off sentence.
 - ["Tell me about a time you failed" - an answer that names a real cost](tell-me-about-a-time-you-failed-interview-answer.md) - the four sentences, a worked example, and the failure stories to avoid.
 - [Design a notification service (push, email, SMS): a system design interview breakdown](system-design-notification-service.md) - priority queues, idempotency, quiet hours and provider failover.
 - [Design a payment system: a system design interview breakdown](system-design-payment-system.md) - idempotency keys, an append-only ledger, and the reconciliation job that makes exactly-once survivable.
