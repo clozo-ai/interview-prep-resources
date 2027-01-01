@@ -171,6 +171,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design visual search (find similar images): the system design interview breakdown](system-design-image-search.md) - one frozen embedding model, sharded HNSW or IVF-PQ over 200M vectors, metadata filter and live availability check, recent-items buffer.
 - ["What does success look like in this role?": the interview answer that proves you'll be measured on outcomes](how-to-answer-what-does-success-look-like-in-this-role.md) - 30/90/180-day frame, outcomes not activities, the question back to the interviewer.
 - ["Tell me about a time you took a risk": the interview answer that shows judgement, not recklessness](how-to-answer-tell-me-about-a-time-you-took-a-risk.md) - the downside with a cost, the cap and the failback, the learning even when it didn't pay off.
+- [Design an end-to-end encrypted password manager: the system design interview breakdown](system-design-password-manager.md) - Argon2id master key wraps a random vault key, HKDF auth key, per-item AEAD with versioned keys, recovery key, item versions + tombstones for sync.
+- [Design crash reporting for a mobile app: the system design interview breakdown](system-design-crash-reporting.md) - normalized stack-trace fingerprint as the grouping key, Kafka by project, rollups with HLL affected users, spike and new-issue alerts.
 
 ## Topics worth covering
 
