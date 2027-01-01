@@ -108,6 +108,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design chat presence: the system design interview breakdown](system-design-chat-presence.md) - TTL heartbeats, state-change-only fan-out, ephemeral typing signals, soft-state last seen.
 - [\"Tell me about a time you took ownership\": the answer that shows judgment, not a badge](tell-me-about-a-time-you-took-ownership-interview-answer.md) - the gap, the decision, the unglamorous work, the result, the boundary.
 - [\"How do you handle ambiguity?\": the answer that shows you can ship without perfect information](how-do-you-handle-ambiguity-interview-answer.md) - the fog, the cheapest question, the reversible assumption.
+- [Design a recommendation feed: the system design interview breakdown](system-design-recommendation-feed.md) - push for the many, pull for the few, rank with a hard timeout, precompute per-user lists.
+- [Design a flash sale: the system design interview breakdown](system-design-flash-sale.md) - one atomic decrement per SKU, reservations with TTLs, idempotency keys, a queue to flatten the spike.
+- [Design inventory for an e-commerce catalog: the system design interview breakdown](system-design-e-commerce-inventory.md) - an append-only ledger per SKU, a cached availability view, reserve/commit.
+- [Design an LLM inference serving system: the system design interview breakdown](system-design-llm-inference-serving.md) - continuous batching, an explicit KV-cache budget, deadlines and 429 back-pressure, prefix caching.
+- [\"What would your last manager say about you?\": how to answer without sounding rehearsed](how-to-answer-what-would-your-last-manager-say-about-you.md) - the headline, the evidence, the honest caveat, the close.
+- [\"Tell me about a time you disagreed with a decision\": how to answer it well](how-to-answer-what-do-you-do-when-you-disagree-with-a-decision.md) - the decision, your evidence, how you raised it, and how you committed either way.
 
 ## Topics worth covering
 
