@@ -196,6 +196,7 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - ["How do you handle ambiguity?": the interview answer that shows you make decisions, not noise](how-to-answer-how-do-you-handle-ambiguity.md) - find the blocking decision, state assumptions and act on reversible calls, write the answer down, and bring a real example.
 - [Design seller payouts: the system design interview breakdown](system-design-seller-payouts.md) - double-entry append-only ledger, pending vs available vs reserve so refunds never claw back, payout reserved under a lock with the payout id as idempotency key, reconciliation instead of blind retries.
 - [Design a referral program: the system design interview breakdown](system-design-referral-program.md) - attribution written once at signup and immutable, qualification on an event that costs the attacker money, conditional state machine with idempotent reward issuance, fraud signals and clawback.
+- [Design gift cards: the system design interview breakdown](system-design-gift-cards.md) - card as a ledger account with a conditional update to never go negative, entries unique per order, checkout reserve then capture/release, hashed codes with rate limiting, liability rollup and expiry as policy.
 
 ## Topics worth covering
 
