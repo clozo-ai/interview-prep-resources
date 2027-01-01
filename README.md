@@ -147,6 +147,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a permissions (RBAC) service: the system design interview breakdown](system-design-permissions-rbac.md) - one check API, roles per tenant, inheritance up the resource tree, cached decisions with event invalidation.
 - ["What do you want to learn in your next role?": the answer that proves you will grow](how-to-answer-what-do-you-want-to-learn.md) - one named capability, why now, why here, how you learn.
 - ["Tell me about a time you automated something": the answer that shows leverage](tell-me-about-a-time-you-automated-something-interview-answer.md) - repeat cost, trust by side-by-side, loud failures, handoff, hours saved.
+- [Design a data export system: the system design interview breakdown](system-design-data-export.md) - async job, watermarked snapshot, keyset-paginated streaming to chunked files, manifest with checksums, signed URL, per-tenant fairness.
+- [Design a zero-downtime database migration: the system design interview breakdown](system-design-zero-downtime-migration.md) - expand, backfill in throttled batches, dual-write, switch reads, contract; every step reversible except the drop.
+- [Design a shopping cart: the system design interview breakdown](system-design-shopping-cart.md) - atomic upsert per (sku, options), guest cart merged idempotently on login, price snapshotted, stock reserved only at checkout.
+- [Design nested comment threads: the system design interview breakdown](system-design-comment-threads.md) - parent_id + root_id + path for subtree reads, keyset pagination, cached top-N for viral posts, soft delete, shadow-ban.
+- ["What are you proud of?": the interview answer that does not sound like a brag](how-to-answer-what-are-you-proud-of.md) - the thing, why it mattered, what it cost, what it changed.
+- ["Tell me about a time you mentored someone": the interview answer that shows you level people up](tell-me-about-a-time-you-mentored-someone-interview-answer.md) - specific actions with cadence, an observable change, credit shared, what you now do differently.
 
 ## Topics worth covering
 
