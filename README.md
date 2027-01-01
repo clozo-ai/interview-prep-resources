@@ -82,6 +82,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a web crawler (Google-style): the system design interview breakdown](system-design-web-crawler.md) - a host-partitioned frontier, politeness by lease, and re-crawl by observed change rate.
 - ["Tell me about a time you missed a deadline": the answer that shows you saw it coming](tell-me-about-a-time-you-missed-a-deadline-interview-answer.md) - the early signal, the recovery, and the one change you kept.
 - [Design a distributed job scheduler (cron at scale): the system design interview breakdown](system-design-job-scheduler.md) - a due index with SKIP LOCKED, leases with heartbeats, and idempotent handlers.
+- [Design a webhook delivery system: the system design interview breakdown](system-design-webhook-delivery.md) - the outbox, a per-merchant queue, and a retry schedule with jitter.
+- [Design a metrics and monitoring system: the system design interview breakdown](system-design-metrics-monitoring.md) - time blocks, XOR-compressed samples, and cardinality as the real cost.
+- [\"What are you passionate about?\": the answer that doesn't sound rehearsed](how-to-answer-what-are-you-passionate-about.md) - one specific thing, why it hooked you, what you did about it.
+- [\"Why should we not hire you?\": the answer that builds trust](how-to-answer-why-should-we-not-hire-you.md) - a real non-fatal gap, the mitigation, and why it isn't a dealbreaker.
+- [Design a real-time leaderboard: the system design interview breakdown](system-design-leaderboard.md) - sharded sorted sets, a merged top 100, and snapshot rank offsets.
+- [\"Tell me about a time you had to persuade someone\": the STAR answer that shows influence](tell-me-about-a-time-you-had-to-persuade-someone-interview-answer.md) - a real disagreement and the moment you changed tack.
 
 ## Topics worth covering
 
