@@ -165,6 +165,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design multi-tenant data isolation for a B2B SaaS: the system design interview breakdown](system-design-multi-tenant-database.md) - tenant_id on every row + row-level security, tenant from the JWT, composite indexes and FKs, tenant-prefixed caches, a dedicated shard for the big tenants.
 - ["What would your colleagues say about you?": the interview answer that shows you without bragging](how-to-answer-what-would-your-colleagues-say-about-you.md) - team view and manager view, the behaviour behind the trait, the friction version.
 - ["Tell me about a time you had to adapt to change": the interview answer that shows you don't need the ground to stay still](how-to-answer-tell-me-about-a-time-you-had-to-adapt-to-change.md) - first move in the first week, the habit you dropped, the rule you carry.
+- [Design file deduplication for a Dropbox-style storage service: the system design interview breakdown](system-design-file-dedupe.md) - content-addressed SHA-256 chunks, upload-check for zero-byte chunks, refcounts bumped idempotently at finalize, zero-ref grace period before the sweep.
+- [Design web analytics (pageviews and unique visitors): the system design interview breakdown](system-design-web-analytics.md) - beacon + Kafka by site, dedupe on event id, HyperLogLog uniques (~0.8% error), rollups only on dashboards, nightly backfill.
+- [Design an e-signature service: the system design interview breakdown](system-design-e-signature.md) - immutable document versions, single-purpose signer tokens, append-only hash-chained audit events, idempotent sealing job into a new PDF.
+- [Design visual search (find similar images): the system design interview breakdown](system-design-image-search.md) - one frozen embedding model, sharded HNSW or IVF-PQ over 200M vectors, metadata filter and live availability check, recent-items buffer.
+- ["What does success look like in this role?": the interview answer that proves you'll be measured on outcomes](how-to-answer-what-does-success-look-like-in-this-role.md) - 30/90/180-day frame, outcomes not activities, the question back to the interviewer.
+- ["Tell me about a time you took a risk": the interview answer that shows judgement, not recklessness](how-to-answer-tell-me-about-a-time-you-took-a-risk.md) - the downside with a cost, the cap and the failback, the learning even when it didn't pay off.
 
 ## Topics worth covering
 
