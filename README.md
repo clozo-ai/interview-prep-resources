@@ -159,6 +159,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design cache invalidation for a product catalog: the system design interview breakdown](system-design-cache-invalidation.md) - cache-aside with delete-on-write on versioned keys, stale-while-revalidate, single-flight against stampedes.
 - ["Tell me about a time you made a mistake": the interview answer that earns trust](how-to-answer-tell-me-about-a-time-you-made-a-mistake.md) - the decision in first person, the impact honestly, the change that prevents the repeat.
 - ["How do you handle criticism?": the interview answer that shows you are easy to work with](how-to-answer-how-do-you-handle-criticism.md) - take it in, separate signal from taste, a recent example, a mechanism you use to ask for it.
+- [Design a GraphQL API for a social feed: the system design interview breakdown](system-design-graphql-api.md) - cursor connections, per-request DataLoaders for the N+1, stored counters, depth + cost limits, persisted queries.
+- [Design link previews (URL unfurling) for a chat app: the system design interview breakdown](system-design-url-preview.md) - async unfurl worker, SSRF guards (private ranges, pinned DNS, redirect re-check), og tags from the head only, re-hosted thumbnails, cached by canonical URL.
+- [Design an online judge (LeetCode-style code runner): the system design interview breakdown](system-design-online-judge.md) - queue + a sandbox per run (microVM, no network, cgroup caps), compile separate from run, honest verdicts, leases and idempotent writes.
+- [Design multi-tenant data isolation for a B2B SaaS: the system design interview breakdown](system-design-multi-tenant-database.md) - tenant_id on every row + row-level security, tenant from the JWT, composite indexes and FKs, tenant-prefixed caches, a dedicated shard for the big tenants.
+- ["What would your colleagues say about you?": the interview answer that shows you without bragging](how-to-answer-what-would-your-colleagues-say-about-you.md) - team view and manager view, the behaviour behind the trait, the friction version.
+- ["Tell me about a time you had to adapt to change": the interview answer that shows you don't need the ground to stay still](how-to-answer-tell-me-about-a-time-you-had-to-adapt-to-change.md) - first move in the first week, the habit you dropped, the rule you carry.
 
 ## Topics worth covering
 
