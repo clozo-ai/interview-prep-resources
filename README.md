@@ -141,6 +141,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a PDF invoice generation service: the system design interview breakdown](system-design-invoice-pdf.md) - gapless number per entity/year in the same txn, pinned template version + snapshot, immutable object store, send-once email.
 - ["What is your management style?": the answer that separates a lead from a boss](how-to-answer-what-is-your-management-style.md) - context over control, two mechanisms, one example, one adaptation.
 - ["Tell me about a time you had competing priorities": the answer that shows you can triage](tell-me-about-a-time-you-had-competing-priorities-interview-answer.md) - impact x deadline x reversibility, tell every owner before it slips.
+- [Design an audit log system: the system design interview breakdown](system-design-audit-log.md) - outbox in the same transaction, append-only store, hash chain + signed daily root, two indexes, lake for old.
+- [Design a distributed unique ID generator: the system design interview breakdown](system-design-id-generation.md) - UUID v7 or Snowflake timestamp+node+sequence, leased node ids, and a separate short public id for URLs.
+- [Design session management for a web app: the system design interview breakdown](system-design-session-management.md) - server-side session as truth, 15-minute access token as cache, instant revoke, rotation, CSRF, fail-open trade-off.
+- [Design a permissions (RBAC) service: the system design interview breakdown](system-design-permissions-rbac.md) - one check API, roles per tenant, inheritance up the resource tree, cached decisions with event invalidation.
+- ["What do you want to learn in your next role?": the answer that proves you will grow](how-to-answer-what-do-you-want-to-learn.md) - one named capability, why now, why here, how you learn.
+- ["Tell me about a time you automated something": the answer that shows leverage](tell-me-about-a-time-you-automated-something-interview-answer.md) - repeat cost, trust by side-by-side, loud failures, handoff, hours saved.
 
 ## Topics worth covering
 
