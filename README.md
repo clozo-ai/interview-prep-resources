@@ -179,6 +179,7 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - ["What will you do in your first 90 days?": the interview answer that shows you'll earn trust before you change things](how-to-answer-what-do-you-do-in-your-first-90-days.md) - learn and listen, ship one small real thing by day 60, own an area by day 90, ask for a 30/60-day check-in.
 - ["Tell me about a time you disagreed with your manager": the answer that shows judgement without sounding difficult](how-to-answer-tell-me-about-a-time-you-disagreed-with-your-manager.md) - disagree in private with evidence and a cheaper test, commit fully after the decision, keep the manager reasonable.
 - ["What is your biggest accomplishment this year?": the interview answer that shows scope, not luck](how-to-answer-what-is-your-biggest-accomplishment-this-year.md) - headline the number, name the obstacle, two or three moves that were yours, the result in evidence, the lesson as a habit.
+- [Design shipping rates at checkout: the system design interview breakdown](system-design-shipping-rates.md) - parallel carrier quotes with a deadline, rate tables cached by carrier/service/zone/rounded weight buckets, stored quote_id re-priced at label purchase, idempotent label buy, carrier timeout skipped with cached fallback.
 
 ## Topics worth covering
 
