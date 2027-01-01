@@ -67,6 +67,13 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - ["Where do you see yourself in five years?": the answer that shows direction](where-do-you-see-yourself-in-five-years-interview-answer.md) - a capability, not a title, with examples and the follow-ups.
 - ["Tell me about a time you led a project": the answer that shows ownership](tell-me-about-a-time-you-led-a-project-interview-answer.md) - the four parts, a worked example, and how to pick the story.
 
+- [Design a stock exchange matching engine: a system design interview breakdown](system-design-stock-exchange.md) - one symbol one sequencer, price-time priority in a sorted ladder, and a write-ahead log before the ack.
+- [Design nearby search (Google Maps / Yelp style): a system design interview breakdown](system-design-nearby-search.md) - geohash or H3 cells as the index, exact haversine ranking, and throttled updates for moving objects.
+- [Design a video streaming service (YouTube-style): a system design interview breakdown](system-design-video-streaming.md) - resumable upload, a transcode fan-out into HLS renditions, and immutable segments behind a CDN.
+- ["Why are you leaving your current job?": the answer that stays about the future](why-are-you-leaving-your-job-interview-answer.md) - three sentences, complaints translated, and the follow-ups.
+- ["What are your salary expectations?": how to answer without naming a number first](how-to-answer-salary-expectations.md) - total comp, close range, and the momentum question instead of a concession.
+- ["Tell me about a time you received difficult feedback": the answer that shows you can hear it](difficult-feedback-interview-answer.md) - the feedback in their words, the loop closed with evidence, and the follow-ups.
+
 ## Topics worth covering
 
 - **Data structures and algorithms**: arrays, strings, hashing, trees, graphs, heaps, tries, dynamic programming, binary search, sliding window.
