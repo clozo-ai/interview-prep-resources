@@ -96,6 +96,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a food delivery platform: the system design interview breakdown](system-design-food-delivery.md) - an explicit order state machine, cell-based matching and WebSocket tracking.
 - [\"How do you handle pressure?\": the interview answer that shows a method, not a mood](how-to-answer-how-do-you-handle-pressure.md) - triage, one story, and the limit you set.
 - [\"Tell me about a time you had to learn something quickly\": the answer that shows how you learn](how-to-answer-tell-me-about-a-time-you-had-to-learn-something-quickly.md) - smallest working example first, then docs, then write down the surprise.
+- [Design document search: the system design interview breakdown](system-design-document-search.md) - the index ranks, a live permission check authorizes, writes keep both honest.
+- [Design an A/B testing platform: the system design interview breakdown](system-design-ab-testing-platform.md) - hash-based sticky assignment, exposure-anchored metrics, an SRM check and a kill switch.
+- [Design an ETA prediction service: the system design interview breakdown](system-design-eta-prediction.md) - cell-partitioned road graph, live edge speeds with historical fallback, a calibrated model with a band.
+- [\"Tell me about a mentor who shaped you\": the answer that shows you can be coached](how-to-answer-tell-me-about-a-mentor.md) - one specific lesson, the habit it changed, and what you pass on.
+- [\"Why do you want to change jobs?\": the answer that sounds like a plan, not an escape](how-to-answer-why-do-you-want-to-change-jobs.md) - what is good, what is missing, why here.
+- [\"How do you prioritise your work?\": the answer that shows a system, not a gut](how-to-answer-how-do-you-prioritise-your-work.md) - criteria, a visible queue, and saying what falls off the list.
 
 ## Topics worth covering
 
