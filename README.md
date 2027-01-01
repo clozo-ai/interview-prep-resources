@@ -197,6 +197,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design seller payouts: the system design interview breakdown](system-design-seller-payouts.md) - double-entry append-only ledger, pending vs available vs reserve so refunds never claw back, payout reserved under a lock with the payout id as idempotency key, reconciliation instead of blind retries.
 - [Design a referral program: the system design interview breakdown](system-design-referral-program.md) - attribution written once at signup and immutable, qualification on an event that costs the attacker money, conditional state machine with idempotent reward issuance, fraud signals and clawback.
 - [Design gift cards: the system design interview breakdown](system-design-gift-cards.md) - card as a ledger account with a conditional update to never go negative, entries unique per order, checkout reserve then capture/release, hashed codes with rate limiting, liability rollup and expiry as policy.
+- [Design a loyalty points program: the system design interview breakdown](system-design-loyalty-points.md) - points as expiring lots spent FIFO, pending earn tied to the refund window, reserve-and-commit redemption with idempotent ledger entries, expiry as a sweep plus read-time filter, liability rollup.
+- [Design OTP login (one-time codes by SMS or email): the system design interview breakdown](system-design-otp-login.md) - hashed single active challenge, atomic consume, per-identifier/IP/challenge attempt caps, uniform responses against enumeration, SMS-pumping defences and provider failover.
 
 ## Topics worth covering
 
