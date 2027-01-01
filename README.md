@@ -153,6 +153,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design nested comment threads: the system design interview breakdown](system-design-comment-threads.md) - parent_id + root_id + path for subtree reads, keyset pagination, cached top-N for viral posts, soft delete, shadow-ban.
 - ["What are you proud of?": the interview answer that does not sound like a brag](how-to-answer-what-are-you-proud-of.md) - the thing, why it mattered, what it cost, what it changed.
 - ["Tell me about a time you mentored someone": the interview answer that shows you level people up](tell-me-about-a-time-you-mentored-someone-interview-answer.md) - specific actions with cadence, an observable change, credit shared, what you now do differently.
+- [Design a checkout across services with a saga: the system design interview breakdown](system-design-saga.md) - orchestrated saga, compensating actions, idempotency keys, outbox, persisted saga state; 2PC is the wrong default.
+- [Design resumable uploads for a 5 GB file: the system design interview breakdown](system-design-resumable-upload.md) - upload sessions, fixed-size parts with per-part checksums, server-side progress, atomic complete.
+- [Design an event-sourced ledger: the system design interview breakdown](system-design-event-sourcing.md) - append-only stream per account, optimistic concurrency on (account_id, version), disposable projections, snapshots.
+- [Design cache invalidation for a product catalog: the system design interview breakdown](system-design-cache-invalidation.md) - cache-aside with delete-on-write on versioned keys, stale-while-revalidate, single-flight against stampedes.
+- ["Tell me about a time you made a mistake": the interview answer that earns trust](how-to-answer-tell-me-about-a-time-you-made-a-mistake.md) - the decision in first person, the impact honestly, the change that prevents the repeat.
+- ["How do you handle criticism?": the interview answer that shows you are easy to work with](how-to-answer-how-do-you-handle-criticism.md) - take it in, separate signal from taste, a recent example, a mechanism you use to ask for it.
 
 ## Topics worth covering
 
