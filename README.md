@@ -90,6 +90,12 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [\"Tell me about a time you had to persuade someone\": the STAR answer that shows influence](tell-me-about-a-time-you-had-to-persuade-someone-interview-answer.md) - a real disagreement and the moment you changed tack.
 - [Design a file sync service (Dropbox-style): the system design interview breakdown](system-design-file-sync.md) - content-addressed blocks, a per-user journal, and conflict copies.
 - [\"Tell me about a time you had a conflict with a coworker\": the STAR answer without the drama](tell-me-about-a-time-you-had-a-conflict-with-a-coworker-interview-answer.md) - the disagreement, the 20-minute conversation, the benchmark.
+- [Design a hotel booking system: the system design interview breakdown](system-design-hotel-booking.md) - a TTL hold between search and payment so a room is never sold twice.
+- [Design an ad click aggregation system: the system design interview breakdown](system-design-ad-click-aggregation.md) - click_id dedupe, a watermark and a correction batch for late events.
+- [Design a payment fraud detection system: the system design interview breakdown](system-design-fraud-detection.md) - online plus offline features, three outcomes, delayed labels.
+- [Design a food delivery platform: the system design interview breakdown](system-design-food-delivery.md) - an explicit order state machine, cell-based matching and WebSocket tracking.
+- [\"How do you handle pressure?\": the interview answer that shows a method, not a mood](how-to-answer-how-do-you-handle-pressure.md) - triage, one story, and the limit you set.
+- [\"Tell me about a time you had to learn something quickly\": the answer that shows how you learn](how-to-answer-tell-me-about-a-time-you-had-to-learn-something-quickly.md) - smallest working example first, then docs, then write down the surprise.
 
 ## Topics worth covering
 
