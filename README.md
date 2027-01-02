@@ -370,6 +370,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a time-series database: the system design interview breakdown](system-design-time-series-database.md) - WAL to head block to immutable columnar blocks, label inverted index, compaction and downsampled rollups, mergeable aggregates, series cardinality limits.
 - [Design a container registry: the system design interview breakdown](system-design-container-registry.md) - content-addressed immutable blobs, resumable two-phase upload, manifest/tag pointer layer, CDN redirects, scoped token auth, mark-and-sweep GC with grace period.
 - [Design a legal case management system: the system design interview breakdown](system-design-legal-case.md) - matter-level access with ethical walls, immutable document versions and privilege, rule-based deadlines with calendar version, frozen invoice lines, trust ledger.
+- [Design a product reviews and ratings service: the system design interview breakdown](system-design-reviews-ratings.md) - review keyed to order item, aggregate projection updated by delta, hot-row sharding, moderation status gates the aggregate, fraud scoring, reply and vote uniqueness.
+- [Design a data retention and deletion system: the system design interview breakdown](system-design-data-retention.md) - asset registry with delete handlers, declarative policies with soft-then-hard deletes, legal hold, tracked erasure requests, backup honesty, content-free tombstones.
 
 ## Topics worth covering
 
