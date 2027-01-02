@@ -387,6 +387,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a farm crop monitoring platform: the system design interview breakdown](system-design-farm-crop-monitoring.md) - field polygons with spatial joins at ingest, noisy sensor validation, rolling-window alert rules with cooldowns, per-field satellite crops, offline field app.
 - [Design an RSVP and guest list service: the system design interview breakdown](system-design-rsvp-management.md) - per-invite tokens as identity, versioned upsert responses, headcount from responses, deadline snapshot, reminder steps.
 - [Design a certificate verification service: the system design interview breakdown](system-design-certificate-verification.md) - signed credentials with issuer keys, published status lists, share tokens and selective fields, honest result taxonomy, key rotation.
+- [Design a school cafeteria pre-order system: the system design interview breakdown](system-design-school-cafeteria-preorder.md) - tickets per (student, date) with server cutoffs, immutable production snapshot, offline pickup, wallet ledger.
+- [Design a tournament bracket system: the system design interview breakdown](system-design-tournament-bracket.md) - bracket as a match tree with derived winners, append-only score reports, versioned bracket document, forfeits and byes.
 
 ## Topics worth covering
 
