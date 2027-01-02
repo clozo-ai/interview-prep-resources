@@ -389,6 +389,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a certificate verification service: the system design interview breakdown](system-design-certificate-verification.md) - signed credentials with issuer keys, published status lists, share tokens and selective fields, honest result taxonomy, key rotation.
 - [Design a school cafeteria pre-order system: the system design interview breakdown](system-design-school-cafeteria-preorder.md) - tickets per (student, date) with server cutoffs, immutable production snapshot, offline pickup, wallet ledger.
 - [Design a tournament bracket system: the system design interview breakdown](system-design-tournament-bracket.md) - bracket as a match tree with derived winners, append-only score reports, versioned bracket document, forfeits and byes.
+- [Design a chargeback and dispute management system: the system design interview breakdown](system-design-chargeback-management.md) - reason-code playbooks, absolute deadlines with escalation, evidence assembly and immutable bundles, append-only liability ledger.
+- [Design a school attendance tracking system: the system design interview breakdown](system-design-school-attendance-tracking.md) - sessions per section and period, exception marking, notices after submit, append-only corrections, snapshot reports.
 
 ## Topics worth covering
 
