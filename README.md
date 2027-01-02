@@ -341,6 +341,18 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a durable workflow engine: the system design interview breakdown](system-design-workflow-orchestration.md) - deterministic replay over append-only history, activity leases and idempotency keys, durable timers.
 - [Design a RAG assistant over company docs: the system design interview breakdown](system-design-rag-assistant.md) - structure-aware chunking with heading context, ACL filters inside the vector store, hybrid retrieval + rerank, refusal threshold.
 - [Design a CI build system: the system design interview breakdown](system-design-ci-build-system.md) - lease-based job queue with at-least-once attempts, ephemeral runners per job, lockfile+image cache keys.
+- [Design a smart meter data platform: the system design interview breakdown](system-design-smart-metering.md) - idempotent 15-min time-series ingest, substation-correlated outage detection, versioned billing with settlement.
+- [Design an elevator dispatch system: the system design interview breakdown](system-design-elevator-dispatch.md) - local safety state machine, ETA-with-stop-cost assignment, local fallback on network loss.
+- [Design a fitness tracking backend: the system design interview breakdown](system-design-fitness-tracking.md) - seq-acknowledged wearable sync, out-of-order samples, incremental daily rollups.
+- [Design a print-on-demand system: the system design interview breakdown](system-design-print-on-demand.md) - delivery-date routing across labs, soft inventory reservation saga, re-route on print failure.
+- [Design predictive maintenance for factory machines: the system design interview breakdown](system-design-predictive-maintenance.md) - edge feature extraction, per-machine baselines, calibrated alerts feeding work orders.
+- [Design grocery delivery slots: the system design interview breakdown](system-design-grocery-delivery-slots.md) - picking + van capacity per zone, atomic slot holds with TTL, cutoffs and wave picking.
+- [Design a pet adoption platform: the system design interview breakdown](system-design-pet-adoption.md) - unique inventory, conditional one-winner approval, search read model with geo and taxonomy.
+- [Design a bike-share system: the system design interview breakdown](system-design-bike-share.md) - dock-event ride closure, intermittent device reconciliation, demand-driven rebalancing.
+- [Design coworking desk booking: the system design interview breakdown](system-design-coworking-desk-booking.md) - range overlap exclusion, check-in-driven no-show release, cached availability bitmaps.
+- [Design a voice assistant pipeline: the system design interview breakdown](system-design-voice-assistant.md) - streaming ASR, local fast path, barge-in cancellation, durable timers.
+- [Design an email marketing platform: the system design interview breakdown](system-design-email-marketing.md) - suppression before every chunk, per-domain throttling, signed tracking, bounce webhooks.
+- [Design a health insurance claims system: the system design interview breakdown](system-design-healthcare-claims.md) - immutable intake, atomic accumulators, versioned adjudication rules, ledger adjustments.
 
 ## Topics worth covering
 
