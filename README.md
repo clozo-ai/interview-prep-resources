@@ -301,6 +301,16 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a model registry: the system design interview breakdown](system-design-model-registry.md) - content-addressed immutable versions, append-only stage transitions, one locked production pointer, hash-verified serving fetch.
 - [Design an ad budget pacing system: the system design interview breakdown](system-design-ad-budget-pacing.md) - spend curve from remaining budget and traffic weights, in-flight upper bound counters, hard cap, in-memory sharded loop.
 - [Design a warranty claims system: the system design interview breakdown](system-design-warranty-claims.md) - versioned policy rules evaluated to clauses, claim state machine, single active resolution, explainable fraud score.
+- [Design a sports court booking system: the system design interview breakdown](system-design-sports-court-booking.md) - slot rows on a court-by-time grid with one conditional update, expiring holds with payment, availability bitmaps in search.
+- [Design a toll collection system: the system design interview breakdown](system-design-toll-collection.md) - gantry store-and-forward with idempotent event ids, passage-to-trip matching, effective-dated tariffs, disputes.
+- [Design a lab results portal: the system design interview breakdown](system-design-lab-results-portal.md) - one versioned observation per analyte, release rules as data, critical-value escalation, scoped proxy access.
+- [Design an ebook lending library: the system design interview breakdown](system-design-ebook-lending.md) - licences as concurrency-controlled copy slots, lazy plus eager loan expiry, hold offers, cross-device progress.
+- [Design an uptime monitoring service: the system design interview breakdown](system-design-uptime-monitoring.md) - SKIP LOCKED probe scheduling, multi-region quorum for down, incident dedupe and escalation pages.
+- [Design an RSS feed reader: the system design interview breakdown](system-design-rss-reader.md) - fetch once per feed and fan out, adaptive polling with ETags, guid dedupe, push-vs-pull timelines.
+- [Design concert seat selection and allocation: the system design interview breakdown](system-design-seat-allocation.md) - one row per seat with conditional updates, timed holds, bitmapped live map, virtual waiting room.
+- [Design an EV charging network: the system design interview breakdown](system-design-ev-charging-network.md) - OCPP chargers as edge devices, unknown-not-available map states, meter-based billing, reservations.
+- [Design a recursive DNS resolver: the system design interview breakdown](system-design-dns-resolver.md) - RRset TTL cache with negative caching, referral walking with bailiwick checks, DNSSEC validation, prefetch.
+- [Design a distributed message broker: the system design interview breakdown](system-design-message-broker.md) - partition logs with ISR acks=all, key-based ordering, consumer group offsets, idempotent producer.
 
 ## Topics worth covering
 
