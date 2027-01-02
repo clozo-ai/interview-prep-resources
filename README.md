@@ -321,6 +321,10 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a resume parser and candidate matching system: the system design interview breakdown](system-design-resume-parser.md) - versioned extraction stages, normalized dates with resolution, explainable match scores.
 - [Design an e-waste pickup and recycling service: the system design interview breakdown](system-design-ewaste-pickup.md) - zone-wave stop budgets, offline driver app, weight-ticket reconciliation, immutable certificates.
 - [Design a website translation service: the system design interview breakdown](system-design-translation-service.md) - immutable locale bundles with version pointers, stale-marked keys, MT caching by content hash.
+- [Design a freelancer marketplace with milestone payments: the system design interview breakdown](system-design-freelancer-marketplace.md) - contract snapshots, per-milestone escrow as a double-entry ledger, acceptance clock and dispute states.
+- [Design podcast ad insertion and measurement: the system design interview breakdown](system-design-podcast-ad-insertion.md) - decisions at download time, frame-boundary stitching without re-encode, honest download-based reporting.
+- [Design a gift registry and wish-list system: the system design interview breakdown](system-design-gift-registry.md) - reserved plus purchased counters in one conditional update, private reservations, no-account guests.
+- [Design a car repair shop booking and service tracking system: the system design interview breakdown](system-design-car-repair-booking.md) - resource-mix slot booking, pull-queue shop floor, parts reservation at quote approval.
 
 ## Topics worth covering
 
