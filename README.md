@@ -353,6 +353,10 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a voice assistant pipeline: the system design interview breakdown](system-design-voice-assistant.md) - streaming ASR, local fast path, barge-in cancellation, durable timers.
 - [Design an email marketing platform: the system design interview breakdown](system-design-email-marketing.md) - suppression before every chunk, per-domain throttling, signed tracking, bounce webhooks.
 - [Design a health insurance claims system: the system design interview breakdown](system-design-healthcare-claims.md) - immutable intake, atomic accumulators, versioned adjudication rules, ledger adjustments.
+- [Design a carpool matching service: the system design interview breakdown](system-design-carpool-matching.md) - geohash + hour indexing, corridor overlap + detour ranking, conditional seat counter, pickup order as small TSP.
+- [Design hospital bed management: the system design interview breakdown](system-design-hospital-bed-management.md) - assigned vs occupied vs dirty states, conditional assignment, cleaning task queue with leases.
+- [Design a donation platform: the system design interview breakdown](system-design-donation-platform.md) - double-entry ledger, idempotent all-or-nothing finaliser, fee/payout separation, chargeback reversals.
+- [Design a public feature request board: the system design interview breakdown](system-design-feature-request-board.md) - unique (post,user) votes, cached top + stream trending, merge preserving one-vote-per-user.
 
 ## Topics worth covering
 
