@@ -357,6 +357,9 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design hospital bed management: the system design interview breakdown](system-design-hospital-bed-management.md) - assigned vs occupied vs dirty states, conditional assignment, cleaning task queue with leases.
 - [Design a donation platform: the system design interview breakdown](system-design-donation-platform.md) - double-entry ledger, idempotent all-or-nothing finaliser, fee/payout separation, chargeback reversals.
 - [Design a public feature request board: the system design interview breakdown](system-design-feature-request-board.md) - unique (post,user) votes, cached top + stream trending, merge preserving one-vote-per-user.
+- [Design an ATM network: the system design interview breakdown](system-design-atm-network.md) - auth hold + completion/reversal idempotent on RRN, stand-in offline mode, journal reconciliation, cassette dispense DP.
+- [Design a social graph service: the system design interview breakdown](system-design-social-graph.md) - bidirectional edge indexes, sharded counters for hot accounts, private/block semantics, offline 2-hop suggestions.
+- [Design a smart home hub: the system design interview breakdown](system-design-smart-home-hub.md) - local-first desired-state control, routine event bus with debounce, hub-dialled remote relay, offline catch-up.
 
 ## Topics worth covering
 
