@@ -384,6 +384,7 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a smart lock access system: the system design interview breakdown](system-design-smart-lock-access.md) - grants evaluated at the lock offline, incremental versioned sync, revocation TTL vs deny list, signed durable access events, battery-friendly polling.
 - [Design a parcel locker network: the system design interview breakdown](system-design-parcel-locker-network.md) - reservation with TTL per size class, compartment state machine driven by door sensors, parcel-bound one-time codes synced offline, deadline and returns.
 - [Design a vending machine fleet telemetry system: the system design interview breakdown](system-design-vending-machine-telemetry.md) - durable idempotent edge event queue, log-then-derived stock and revenue, offline detection, route planning from stock, cash handover audit.
+- [Design a farm crop monitoring platform: the system design interview breakdown](system-design-farm-crop-monitoring.md) - field polygons with spatial joins at ingest, noisy sensor validation, rolling-window alert rules with cooldowns, per-field satellite crops, offline field app.
 
 ## Topics worth covering
 
