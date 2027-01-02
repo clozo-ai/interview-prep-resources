@@ -393,6 +393,16 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a school attendance tracking system: the system design interview breakdown](system-design-school-attendance-tracking.md) - sessions per section and period, exception marking, notices after submit, append-only corrections, snapshot reports.
 - [Design a school tuition fee billing system: the system design interview breakdown](system-design-tuition-fee-billing.md) - versioned fee structures expanded into lines, idempotent term batch, unallocated payment pool, numbered receipt PDFs, arrears buckets.
 - [Design a photo printing service: the system design interview breakdown](system-design-photo-printing.md) - resumable uploads to object storage, DPI gate and crop rect, print-ready versions, lab batching and barcode packing, capacity dates.
+- [Design a blood bank inventory system: the system design interview breakdown](system-design-blood-bank-inventory.md) - one donation fans out into expiring units, tests gate release, cold-chain quarantine, oldest-first allocation.
+- [Design a game matchmaking service: the system design interview breakdown](system-design-game-matchmaking.md) - in-memory regional queues, expanding tolerance, party packing, ready-check with priority requeue.
+- [Design an airline crew scheduling system: the system design interview breakdown](system-design-airline-crew-scheduling.md) - batch pairings and bids, versioned legality rules, human-in-the-loop day-of recovery.
+- [Design a driving test booking system: the system design interview breakdown](system-design-driving-test-booking.md) - slots bound examiner and bay with unique constraints, holds with expiry, waitlist fairness, offline results.
+- [Design a customs clearance platform: the system design interview breakdown](system-design-customs-clearance.md) - versioned declarations, dated tariffs, reproducible assessments, risk routing, release tokens.
+- [Design a product recall management system: the system design interview breakdown](system-design-product-recall-management.md) - scope as lot + serial ranges, tracked notifications, remedy proof, completion projections.
+- [Design a clinical trial recruitment platform: the system design interview breakdown](system-design-clinical-trial-recruitment.md) - versioned eligibility criteria, pre-filtered matching, site capacity slots, consent as a gate.
+- [Design a domain registrar: the system design interview breakdown](system-design-domain-registrar.md) - registry orders with reconciliation, lifecycle dates as config, two-sided transfer protocol, DNS decoupled.
+- [Design a student loan servicing system: the system design interview breakdown](system-design-student-loan-servicing.md) - append-only ledger, daily idempotent interest accrual, versioned repayment plans, reversible adjustment batches.
+- [Design a flight delay compensation platform: the system design interview breakdown](system-design-flight-delay-compensation.md) - facts from flight data under jurisdiction rules, async verification workflow, payout idempotency, legal clock.
 
 ## Topics worth covering
 
