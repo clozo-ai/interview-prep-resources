@@ -291,6 +291,16 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design an escrow service: the system design interview breakdown](system-design-escrow.md) - double-entry ledger, state transition and journal entry committed together, exactly one release winner, dispute splits, daily provider reconciliation.
 - [Design an audio transcription service: the system design interview breakdown](system-design-audio-transcription.md) - chunk-parallel DAG with overlap and stitching, per-stage artifacts keyed by job and chunk, diarisation and alignment, model version kept with the transcript.
 - [Design a pharmacy system: the system design interview breakdown](system-design-pharmacy.md) - prescription state machine with signed pharmacist verification, batch/lot stock with FEFO expiry, controlled-drug perpetual ledger, hash-chained audit log.
+- [Design an online exam proctoring system: the system design interview breakdown](system-design-exam-proctoring.md) - client as sensor with sequence-numbered chunks, versioned detection events, leased proctor pool, sealed session with pinned clips.
+- [Design a tutoring marketplace: the system design interview breakdown](system-design-tutoring-marketplace.md) - recurring availability rules in the tutor time zone, unique-constrained UTC booking holds, Bayesian ratings, ledger payout after completed sessions.
+- [Design a gym class booking system: the system design interview breakdown](system-design-gym-class-booking.md) - materialised class instances, conditional capacity increment, priority waitlist with expiring offers, no-show policy.
+- [Design a property listings site: the system design interview breakdown](system-design-property-listings.md) - listing state machine with outbox to a versioned search index, geo viewport clustering, presigned media uploads, inquiry dedupe.
+- [Design search autocomplete (typeahead): the system design interview breakdown](system-design-search-autocomplete.md) - sharded prefix trie with top-K per node, rolling popularity snapshots with a trending delta, debounce and caching.
+- [Design a data lineage system: the system design interview breakdown](system-design-data-lineage.md) - declared static edges plus observed runtime edges, bounded traversal returning paths and owners, versioned graph history.
+- [Design a data annotation platform: the system design interview breakdown](system-design-data-annotation.md) - leased task queue with expiring claims, overlap agreement plus gold tasks, immutable annotations and review verdicts.
+- [Design a model registry: the system design interview breakdown](system-design-model-registry.md) - content-addressed immutable versions, append-only stage transitions, one locked production pointer, hash-verified serving fetch.
+- [Design an ad budget pacing system: the system design interview breakdown](system-design-ad-budget-pacing.md) - spend curve from remaining budget and traffic weights, in-flight upper bound counters, hard cap, in-memory sharded loop.
+- [Design a warranty claims system: the system design interview breakdown](system-design-warranty-claims.md) - versioned policy rules evaluated to clauses, claim state machine, single active resolution, explainable fraud score.
 
 ## Topics worth covering
 
