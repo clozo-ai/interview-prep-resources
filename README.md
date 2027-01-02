@@ -325,6 +325,10 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design podcast ad insertion and measurement: the system design interview breakdown](system-design-podcast-ad-insertion.md) - decisions at download time, frame-boundary stitching without re-encode, honest download-based reporting.
 - [Design a gift registry and wish-list system: the system design interview breakdown](system-design-gift-registry.md) - reserved plus purchased counters in one conditional update, private reservations, no-account guests.
 - [Design a car repair shop booking and service tracking system: the system design interview breakdown](system-design-car-repair-booking.md) - resource-mix slot booking, pull-queue shop floor, parts reservation at quote approval.
+- [Design a fleet telematics platform: the system design interview breakdown](system-design-fleet-telematics.md) - device sequence dedupe, driver assignment with unknown state, hourly rollups merged on water-mark.
+- [Design a digital signage platform: the system design interview breakdown](system-design-digital-signage.md) - desired-state loop per player, CDN asset diff by hash, proof-of-play log with gap detection.
+- [Design a lost-and-found matching system: the system design interview breakdown](system-design-lost-and-found.md) - recall-first fuzzy matching with human confirmation, private descriptions, custody chain.
+- [Design an amateur sports league scheduling system: the system design interview breakdown](system-design-sports-league-scheduling.md) - fixture generation then slot assignment, rolling horizon, immutable schedule versions with diffs.
 
 ## Topics worth covering
 
