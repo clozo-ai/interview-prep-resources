@@ -329,6 +329,16 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a digital signage platform: the system design interview breakdown](system-design-digital-signage.md) - desired-state loop per player, CDN asset diff by hash, proof-of-play log with gap detection.
 - [Design a lost-and-found matching system: the system design interview breakdown](system-design-lost-and-found.md) - recall-first fuzzy matching with human confirmation, private descriptions, custody chain.
 - [Design an amateur sports league scheduling system: the system design interview breakdown](system-design-sports-league-scheduling.md) - fixture generation then slot assignment, rolling horizon, immutable schedule versions with diffs.
+- [Design a trending topics service: the system design interview breakdown](system-design-trending-topics.md) - velocity vs baseline scoring, per-user contribution caps, HLL unique counts per minute window.
+- [Design Pastebin: the system design interview breakdown](system-design-pastebin.md) - content-hash blobs with ref-counted GC, edge caching with singleflight on viral reads, raw-content origin for XSS safety.
+- [Design a load balancer: the system design interview breakdown](system-design-load-balancer.md) - L4 vs L7, graceful drain before backend removal, active + passive health checks, power-of-two-choices.
+- [Design a distributed key-value store: the system design interview breakdown](system-design-key-value-store.md) - consistent hashing with vnodes, vector clocks, hinted handoff, LSM storage and Merkle-tree anti-entropy.
+- [Design object storage: the system design interview breakdown](system-design-object-storage.md) - metadata plane separate from immutable blobs, erasure coding vs replication, multipart upload and repair loop.
+- [Design an internal knowledge base: the system design interview breakdown](system-design-knowledge-base.md) - inherited ACLs with subtree invalidation, index-side permission filters, versioned rich-text blocks.
+- [Design an LLM guardrails pipeline: the system design interview breakdown](system-design-llm-guardrails.md) - deterministic checks before classifiers, fail-open per rule, versioned policy and prompt boundary handling.
+- [Design an AI code review bot: the system design interview breakdown](system-design-ai-code-review.md) - head-sha dedupe, incremental diffs, snippet fingerprints to stop repeat comments, confidence gating.
+- [Design a GPU cluster scheduler: the system design interview breakdown](system-design-gpu-cluster-scheduler.md) - gang scheduling, backfill, fair-share with ageing, preemption with checkpoints, GPU health.
+- [Design a durable workflow engine: the system design interview breakdown](system-design-workflow-orchestration.md) - deterministic replay over append-only history, activity leases and idempotency keys, durable timers.
 
 ## Topics worth covering
 
