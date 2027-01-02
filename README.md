@@ -339,6 +339,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design an AI code review bot: the system design interview breakdown](system-design-ai-code-review.md) - head-sha dedupe, incremental diffs, snippet fingerprints to stop repeat comments, confidence gating.
 - [Design a GPU cluster scheduler: the system design interview breakdown](system-design-gpu-cluster-scheduler.md) - gang scheduling, backfill, fair-share with ageing, preemption with checkpoints, GPU health.
 - [Design a durable workflow engine: the system design interview breakdown](system-design-workflow-orchestration.md) - deterministic replay over append-only history, activity leases and idempotency keys, durable timers.
+- [Design a RAG assistant over company docs: the system design interview breakdown](system-design-rag-assistant.md) - structure-aware chunking with heading context, ACL filters inside the vector store, hybrid retrieval + rerank, refusal threshold.
+- [Design a CI build system: the system design interview breakdown](system-design-ci-build-system.md) - lease-based job queue with at-least-once attempts, ephemeral runners per job, lockfile+image cache keys.
 
 ## Topics worth covering
 
