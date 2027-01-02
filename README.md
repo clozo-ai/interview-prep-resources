@@ -311,6 +311,16 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design an EV charging network: the system design interview breakdown](system-design-ev-charging-network.md) - OCPP chargers as edge devices, unknown-not-available map states, meter-based billing, reservations.
 - [Design a recursive DNS resolver: the system design interview breakdown](system-design-dns-resolver.md) - RRset TTL cache with negative caching, referral walking with bailiwick checks, DNSSEC validation, prefetch.
 - [Design a distributed message broker: the system design interview breakdown](system-design-message-broker.md) - partition logs with ISR acks=all, key-based ordering, consumer group offsets, idempotent producer.
+- [Design a boat rental marketplace: the system design interview breakdown](system-design-boat-rental.md) - slot rows with a unique constraint, offline check-out checklist with photos, licence and weather-cancel rules.
+- [Design a veterinary practice booking and records system: the system design interview breakdown](system-design-vet-appointments.md) - pet as the patient, microchip merge, resource-set slots, append-only clinical notes, vaccine reminders.
+- [Design a remote notary and document signing service: the system design interview breakdown](system-design-notary-signing.md) - envelope state machine, tiered identity evidence, detached seal over content hash, commission dates.
+- [Design a museum ticketing and timed-entry system: the system design interview breakdown](system-design-museum-tickets.md) - pre-reserved special exhibition capacity, virtual waiting room, offline-verifiable QR at the door.
+- [Design airport baggage tracking: the system design interview breakdown](system-design-baggage-tracking.md) - scanner event log plus projections, load-sheet reconciliation at close-out, missing-scan watchdog.
+- [Design school bus tracking and parent notifications: the system design interview breakdown](system-design-school-bus-tracking.md) - buffered GPS pings, dwell-gated geofences, offline RFID boarding ledger, alert dedupe.
+- [Design multi-touch ad attribution: the system design interview breakdown](system-design-ad-attribution.md) - deterministic identity graph, windowed recompute with provisional vs final credit, viewability filters.
+- [Design a resume parser and candidate matching system: the system design interview breakdown](system-design-resume-parser.md) - versioned extraction stages, normalized dates with resolution, explainable match scores.
+- [Design an e-waste pickup and recycling service: the system design interview breakdown](system-design-ewaste-pickup.md) - zone-wave stop budgets, offline driver app, weight-ticket reconciliation, immutable certificates.
+- [Design a website translation service: the system design interview breakdown](system-design-translation-service.md) - immutable locale bundles with version pointers, stale-marked keys, MT caching by content hash.
 
 ## Topics worth covering
 
