@@ -391,6 +391,8 @@ If you cannot get past step 4 on your own, look at the answer, then close it and
 - [Design a tournament bracket system: the system design interview breakdown](system-design-tournament-bracket.md) - bracket as a match tree with derived winners, append-only score reports, versioned bracket document, forfeits and byes.
 - [Design a chargeback and dispute management system: the system design interview breakdown](system-design-chargeback-management.md) - reason-code playbooks, absolute deadlines with escalation, evidence assembly and immutable bundles, append-only liability ledger.
 - [Design a school attendance tracking system: the system design interview breakdown](system-design-school-attendance-tracking.md) - sessions per section and period, exception marking, notices after submit, append-only corrections, snapshot reports.
+- [Design a school tuition fee billing system: the system design interview breakdown](system-design-tuition-fee-billing.md) - versioned fee structures expanded into lines, idempotent term batch, unallocated payment pool, numbered receipt PDFs, arrears buckets.
+- [Design a photo printing service: the system design interview breakdown](system-design-photo-printing.md) - resumable uploads to object storage, DPI gate and crop rect, print-ready versions, lab batching and barcode packing, capacity dates.
 
 ## Topics worth covering
 
